@@ -1,0 +1,597 @@
+{
+    "kind": "frozen",
+    "label": "2026-12",
+    "received_at": "2026-12-01T03:15:00.408827Z",
+    "stale": false,
+    "payload": {
+        "kpis": [
+            {
+                "den": 4676959,
+                "key": "strict",
+                "num": 878774,
+                "pct": 18.79,
+                "as_of": null,
+                "subset": false
+            },
+            {
+                "den": 4676959,
+                "key": "adv",
+                "num": 407034,
+                "pct": 8.7,
+                "as_of": null,
+                "subset": false
+            },
+            {
+                "den": 4676959,
+                "key": "no_cmp",
+                "num": 3082156,
+                "pct": 65.9,
+                "as_of": null,
+                "subset": false
+            },
+            {
+                "den": 1594803,
+                "key": "kern",
+                "num": 352165,
+                "pct": 22.08,
+                "as_of": null,
+                "subset": false
+            },
+            {
+                "den": 4676959,
+                "key": "ext_fonts",
+                "num": 1104429,
+                "pct": 23.61,
+                "as_of": null,
+                "subset": false
+            },
+            {
+                "den": 4548807,
+                "key": "tls_critical",
+                "num": 2028241,
+                "pct": 44.59,
+                "as_of": null,
+                "subset": false
+            },
+            {
+                "den": 200742,
+                "key": "banner_bad",
+                "num": 181564,
+                "pct": 90.45,
+                "as_of": "2026-11-06",
+                "subset": true
+            },
+            {
+                "den": 16514,
+                "key": "a11y_critical",
+                "num": 6765,
+                "pct": 40.97,
+                "as_of": "2026-07-30",
+                "subset": true
+            }
+        ],
+        "meta": {
+            "min_cell_n": 200,
+            "scan_cutoff": "2026-08-08",
+            "definitions_version": "2026-09-11"
+        },
+        "index": {
+            "red_n": 3917153,
+            "red_pct": 83.75,
+            "no_red_pct": 15.71
+        },
+        "corpus": {
+            "clean_n": 4676959,
+            "scanned_ok": 6012178,
+            "domains_checked": 9064895
+        },
+        "branchen": {
+            "avg": {
+                "red": 75.7,
+                "nocmp": 48.7,
+                "strict": 20.6
+            },
+            "rows": [
+                {
+                    "key": "bars",
+                    "red": 82.6,
+                    "label": "Bars",
+                    "nocmp": 57.1,
+                    "strict": 22.0
+                },
+                {
+                    "key": "architekten",
+                    "red": 82.2,
+                    "label": "Architekten",
+                    "nocmp": 61.5,
+                    "strict": 13.9
+                },
+                {
+                    "key": "ferienwohnungen",
+                    "red": 80.0,
+                    "label": "Ferienwohnungen",
+                    "nocmp": 58.9,
+                    "strict": 18.1
+                },
+                {
+                    "key": "kosmetik",
+                    "red": 79.7,
+                    "label": "Kosmetik",
+                    "nocmp": 50.3,
+                    "strict": 21.5
+                },
+                {
+                    "key": "restaurants",
+                    "red": 78.2,
+                    "label": "Restaurants",
+                    "nocmp": 48.8,
+                    "strict": 23.8
+                },
+                {
+                    "key": "coaches",
+                    "red": 77.7,
+                    "label": "Coaches",
+                    "nocmp": 52.5,
+                    "strict": 17.1
+                },
+                {
+                    "key": "cafes",
+                    "red": 77.6,
+                    "label": "Caf\u00e9s",
+                    "nocmp": 49.7,
+                    "strict": 21.4
+                },
+                {
+                    "key": "webagenturen",
+                    "red": 77.6,
+                    "label": "Webagenturen",
+                    "nocmp": 46.3,
+                    "strict": 27.9
+                },
+                {
+                    "key": "friseure",
+                    "red": 77.3,
+                    "label": "Friseure",
+                    "nocmp": 53.3,
+                    "strict": 17.6
+                },
+                {
+                    "key": "imbiss",
+                    "red": 77.0,
+                    "label": "Imbiss",
+                    "nocmp": 46.5,
+                    "strict": 26.9
+                },
+                {
+                    "key": "kfz-werkstaetten",
+                    "red": 76.8,
+                    "label": "Kfz-Werkst\u00e4tten",
+                    "nocmp": 48.8,
+                    "strict": 21.1
+                },
+                {
+                    "key": "it-dienstleister",
+                    "red": 76.6,
+                    "label": "IT-Dienstleister",
+                    "nocmp": 45.9,
+                    "strict": 26.9
+                },
+                {
+                    "key": "anwaelte",
+                    "red": 76.5,
+                    "label": "Anw\u00e4lte",
+                    "nocmp": 53.5,
+                    "strict": 17.0
+                },
+                {
+                    "key": "floristen",
+                    "red": 75.9,
+                    "label": "Floristen",
+                    "nocmp": 52.4,
+                    "strict": 17.7
+                },
+                {
+                    "key": "handwerk",
+                    "red": 75.1,
+                    "label": "Handwerk",
+                    "nocmp": 49.9,
+                    "strict": 18.4
+                },
+                {
+                    "key": "hotels",
+                    "red": 74.5,
+                    "label": "Hotels",
+                    "nocmp": 45.9,
+                    "strict": 21.0
+                },
+                {
+                    "key": "ingenieurbueros",
+                    "red": 72.9,
+                    "label": "Ingenieurb\u00fcros",
+                    "nocmp": 52.0,
+                    "strict": 12.2
+                },
+                {
+                    "key": "unternehmensberatung",
+                    "red": 72.9,
+                    "label": "Unternehmensberatung",
+                    "nocmp": 43.6,
+                    "strict": 25.5
+                },
+                {
+                    "key": "fitnessstudios",
+                    "red": 72.2,
+                    "label": "Fitnessstudios",
+                    "nocmp": 39.5,
+                    "strict": 25.4
+                },
+                {
+                    "key": "tieraerzte",
+                    "red": 72.2,
+                    "label": "Tier\u00e4rzte",
+                    "nocmp": 46.9,
+                    "strict": 16.6
+                },
+                {
+                    "key": "steuerberater",
+                    "red": 71.7,
+                    "label": "Steuerberater",
+                    "nocmp": 46.6,
+                    "strict": 15.0
+                },
+                {
+                    "key": "fahrschulen",
+                    "red": 71.1,
+                    "label": "Fahrschulen",
+                    "nocmp": 45.1,
+                    "strict": 18.6
+                },
+                {
+                    "key": "arztpraxen",
+                    "red": 69.6,
+                    "label": "Arztpraxen",
+                    "nocmp": 47.2,
+                    "strict": 14.6
+                },
+                {
+                    "key": "gemeinden",
+                    "red": 69.6,
+                    "label": "Gemeinden",
+                    "nocmp": 49.7,
+                    "strict": 17.5
+                },
+                {
+                    "key": "zahnaerzte",
+                    "red": 69.6,
+                    "label": "Zahn\u00e4rzte",
+                    "nocmp": 43.4,
+                    "strict": 15.2
+                },
+                {
+                    "key": "hausverwaltungen",
+                    "red": 69.1,
+                    "label": "Hausverwaltungen",
+                    "nocmp": 45.6,
+                    "strict": 19.1
+                },
+                {
+                    "key": "bestatter",
+                    "red": 66.3,
+                    "label": "Bestatter",
+                    "nocmp": 31.8,
+                    "strict": 24.3
+                },
+                {
+                    "key": "immobilienmakler",
+                    "red": 64.5,
+                    "label": "Immobilienmakler",
+                    "nocmp": 35.7,
+                    "strict": 21.4
+                }
+            ]
+        },
+        "cmp_share": [
+            {
+                "pct": 25.94,
+                "name": "generisch erkannt"
+            },
+            {
+                "pct": 10.32,
+                "name": "Complianz"
+            },
+            {
+                "pct": 9.6,
+                "name": "Cookieconsent"
+            },
+            {
+                "pct": 9.28,
+                "name": "Borlabs Cookie"
+            },
+            {
+                "pct": 5.48,
+                "name": "Wix Cookie Consent"
+            },
+            {
+                "pct": 4.3,
+                "name": "Usercentrics"
+            },
+            {
+                "pct": 4.02,
+                "name": "Jimdo Cookie Control"
+            },
+            {
+                "pct": 3.97,
+                "name": "Real Cookie Banner"
+            },
+            {
+                "pct": 3.84,
+                "name": "Cookie Notice (dFactory)"
+            },
+            {
+                "pct": 3.49,
+                "name": "Cookiebot"
+            },
+            {
+                "pct": 2.54,
+                "name": "Shopify Privacy Banner"
+            },
+            {
+                "pct": 2.49,
+                "name": "CCM19"
+            },
+            {
+                "pct": 2.27,
+                "name": "CookieYes"
+            },
+            {
+                "pct": 2.12,
+                "name": "Cookie Law Info"
+            },
+            {
+                "pct": 1.56,
+                "name": "Klaro"
+            }
+        ],
+        "tools_top": [
+            {
+                "n": 226337,
+                "pct": 4.84,
+                "name": "Google Ads",
+                "category": "advertising"
+            },
+            {
+                "n": 219410,
+                "pct": 4.69,
+                "name": "Google Analytics 4",
+                "category": "analytics"
+            },
+            {
+                "n": 123627,
+                "pct": 2.64,
+                "name": "Google DoubleClick",
+                "category": "retargeting"
+            },
+            {
+                "n": 116888,
+                "pct": 2.5,
+                "name": "Universal Analytics",
+                "category": "analytics"
+            },
+            {
+                "n": 81959,
+                "pct": 1.75,
+                "name": "Meta Pixel",
+                "category": "advertising"
+            },
+            {
+                "n": 80453,
+                "pct": 1.72,
+                "name": "Google Ad Traffic Quality",
+                "category": "advertising"
+            },
+            {
+                "n": 65039,
+                "pct": 1.39,
+                "name": "Google AdSense",
+                "category": "advertising"
+            },
+            {
+                "n": 39257,
+                "pct": 0.84,
+                "name": "PagePulse",
+                "category": "analytics"
+            },
+            {
+                "n": 38778,
+                "pct": 0.83,
+                "name": "Snowplow",
+                "category": "analytics"
+            },
+            {
+                "n": 35167,
+                "pct": 0.75,
+                "name": "Cloudflare Web Analytics",
+                "category": "analytics"
+            }
+        ],
+        "data_as_of": "2026-12-01T03:06:54.316896Z",
+        "computed_at": "2026-12-01T03:07:43.660201Z",
+        "volume_daily": [
+            {
+                "day": "2026-10-27",
+                "scans": 222981
+            },
+            {
+                "day": "2026-10-28",
+                "scans": 237052
+            },
+            {
+                "day": "2026-10-29",
+                "scans": 277465
+            },
+            {
+                "day": "2026-10-30",
+                "scans": 136538
+            },
+            {
+                "day": "2026-10-31",
+                "scans": 58067
+            },
+            {
+                "day": "2026-11-01",
+                "scans": 181140
+            },
+            {
+                "day": "2026-11-02",
+                "scans": 183739
+            },
+            {
+                "day": "2026-11-03",
+                "scans": 90032
+            },
+            {
+                "day": "2026-11-04",
+                "scans": 10589
+            },
+            {
+                "day": "2026-11-05",
+                "scans": 8311
+            },
+            {
+                "day": "2026-11-06",
+                "scans": 8873
+            },
+            {
+                "day": "2026-11-07",
+                "scans": 6922
+            },
+            {
+                "day": "2026-11-08",
+                "scans": 6747
+            },
+            {
+                "day": "2026-11-09",
+                "scans": 7757
+            },
+            {
+                "day": "2026-11-10",
+                "scans": 8570
+            },
+            {
+                "day": "2026-11-11",
+                "scans": 9340
+            },
+            {
+                "day": "2026-11-12",
+                "scans": 40928
+            },
+            {
+                "day": "2026-11-13",
+                "scans": 98812
+            },
+            {
+                "day": "2026-11-14",
+                "scans": 99230
+            },
+            {
+                "day": "2026-11-15",
+                "scans": 89251
+            },
+            {
+                "day": "2026-11-16",
+                "scans": 43794
+            },
+            {
+                "day": "2026-11-17",
+                "scans": 11264
+            },
+            {
+                "day": "2026-11-18",
+                "scans": 10509
+            },
+            {
+                "day": "2026-11-19",
+                "scans": 10172
+            },
+            {
+                "day": "2026-11-20",
+                "scans": 12071
+            },
+            {
+                "day": "2026-11-21",
+                "scans": 7939
+            },
+            {
+                "day": "2026-11-22",
+                "scans": 8696
+            },
+            {
+                "day": "2026-11-23",
+                "scans": 10258
+            },
+            {
+                "day": "2026-11-24",
+                "scans": 11384
+            },
+            {
+                "day": "2026-11-25",
+                "scans": 11858
+            },
+            {
+                "day": "2026-11-26",
+                "scans": 14305
+            },
+            {
+                "day": "2026-11-27",
+                "scans": 11725
+            },
+            {
+                "day": "2026-11-28",
+                "scans": 22277
+            },
+            {
+                "day": "2026-11-29",
+                "scans": 30946
+            },
+            {
+                "day": "2026-11-30",
+                "scans": 40562
+            }
+        ],
+        "scan_outcomes": [
+            {
+                "n": 691916,
+                "reason": "ssl_error"
+            },
+            {
+                "n": 633570,
+                "reason": "unreachable"
+            },
+            {
+                "n": 572242,
+                "reason": "bot_blocked"
+            },
+            {
+                "n": 487198,
+                "reason": "parked_domain"
+            },
+            {
+                "n": 459231,
+                "reason": "load_error"
+            },
+            {
+                "n": 132962,
+                "reason": "not_a_webpage"
+            },
+            {
+                "n": 94181,
+                "reason": "unsafe_url"
+            },
+            {
+                "n": 36667,
+                "reason": "dns_error"
+            }
+        ],
+        "schema_version": 1
+    }
+}

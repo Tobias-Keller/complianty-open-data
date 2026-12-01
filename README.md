@@ -40,6 +40,17 @@ service before the consent click), **not a legal assessment** of the individual 
 | [`complianty-studie-2026-aggregiert.csv`](complianty-studie-2026-aggregiert.csv) / [`.json`](complianty-studie-2026-aggregiert.json) | Version 1 (June 2026), unchanged |
 | [`README-daten.md`](README-daten.md) | Version 1 data dictionary (German) |
 
+### DSGVO-Monitor (monthly citation snapshot)
+
+| File | Content |
+|---|---|
+| [`dsgvo-monitor/zitierstand-2026-12.json`](dsgvo-monitor/zitierstand-2026-12.json) | Frozen monthly snapshot of the [DSGVO-Monitor](https://complianty.de/dsgvo-monitor/), label 2026-12 (frozen 2026-12-01, data as of 2026-12-01). Identical to https://complianty.de/assets/dsgvo-monitor/zitierstand.json |
+
+The monitor is a separate, continuously updated series (corpus of 4,676,959 cleaned websites
+in this snapshot); its numbers differ from the study above because the corpus has grown.
+Only the frozen snapshot is citable, not the live values. Values shift between snapshots
+because newly scanned websites enter the corpus, not because the web changed.
+
 CSV columns: `bereich` (topic block) · `kennzahl` (metric / service / CMP name) ·
 `seiten` (absolute number of distinct websites) · `anteil_prozent` (percentage;
 reference base is the full corpus unless the metric states otherwise).
@@ -92,6 +103,7 @@ commercial interest in the topic is hereby disclosed.
 
 ## Changelog
 
+- **Monitor 2026-12 (2026-12-01):** Added the frozen DSGVO-Monitor snapshot `dsgvo-monitor/zitierstand-2026-12.json`. Study data unchanged.
 - **2.0 (2026-11-03):** Re-analysis on 3,158,515 sites (data as of 2026-09-14 to 2026-11-02),
   current fingerprint catalog, new validation sample, counter-check against v1.
 - **1.0 (2026-08-19):** First release as open data under CC BY 4.0 (study data as of 2026-06-18).
